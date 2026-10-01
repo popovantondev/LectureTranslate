@@ -1,46 +1,45 @@
-name: Bug report
-description: Report a reproducible problem using synthetic data.
-labels: [bug]
+name: "Bug report · English"
+description: "Report a reproducible problem."
+title: "[Bug] "
 body:
   - type: markdown
     attributes:
-      value: >
-        Do not attach real lecture files, project archives, logs, credentials,
-        private paths, email addresses, or screenshots containing private data.
-        Replace examples with synthetic content.
+      value: "Do not include passwords, tokens, session files, private paths or personal data. Use synthetic examples and redact screenshots."
   - type: input
     id: version
     attributes:
-      label: App version and build
-      placeholder: 3.5.0 / 15
+      label: "Application version"
+      placeholder: "3.5.1"
     validations:
       required: true
   - type: input
-    id: macos
+    id: system
     attributes:
-      label: macOS version and Mac type
-      placeholder: macOS 15, Apple Silicon
+      label: "Operating system and hardware"
+      placeholder: "macOS 15+ · Apple Silicon"
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
-      label: Steps to reproduce
-      description: Use synthetic subtitle text and generic file names.
-      placeholder: |
-        1. Create a short synthetic SRT...
-        2. Add it to the queue...
-        3. Observe...
+      label: "Steps to reproduce"
     validations:
       required: true
   - type: textarea
     id: expected
     attributes:
-      label: Expected and actual behavior
+      label: "Expected result"
     validations:
       required: true
   - type: textarea
-    id: checks
+    id: actual
     attributes:
-      label: Relevant checks or sanitized error message
-      description: Remove local paths and private data before posting.
+      label: "Actual result"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Sanitized error message or screenshot"
+    validations:
+      required: false
